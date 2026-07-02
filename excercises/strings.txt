@@ -1,0 +1,99 @@
+🔹 Level 1: Basics
+Concatenation Practice
+
+Create two strings: firstName and lastName.
+
+Combine them into a full name using:
+
+concat()
+
+Template literals
+
+The + operator
+
+Character Access
+
+Given the string "JavaScript", print:
+
+The first character using charAt()
+
+The last character using .at(-1)
+
+Index Search
+
+Find the index of "a" in "Banana".
+
+Find the last index of "a" in "Banana".
+
+🔹 Level 2: Substrings & Transformation
+Slice & Substring
+
+Extract "Script" from "JavaScript" using both slice() and substring().
+
+Case Conversion
+
+Convert "HELLO world" to lowercase.
+
+Convert "hello world" to uppercase.
+
+Trimming
+
+Given " Learn JS ", remove spaces at:
+
+Start (trimStart())
+
+End (trimEnd())
+
+Both (trim())
+
+🔹 Level 3: Searching & Replacing
+Replace
+
+Replace "dog" with "cat" in "The dog is barking" using replace().
+
+Replace all "dog" occurrences in "dog dog dog" using replaceAll().
+
+Includes / StartsWith / EndsWith
+
+Check if "JavaScript" includes "Script".
+
+Check if "JavaScript" starts with "Java".
+
+Check if "JavaScript" ends with "Script".
+
+🔹 Level 4: Splitting & Counting
+Split
+
+Split "apple,banana,orange" into an array.
+
+Count how many words are in "Learning JavaScript is fun".
+
+Word Lengths
+
+For each word in "Coding is powerful", print the word and its length.
+
+🔹 Level 5: Padding & Repeating
+PadStart / PadEnd
+
+Format a phone number 78912 so it becomes "00078912" using padStart().
+
+Format "ID123" so it becomes "ID123*****" using padEnd().
+
+Repeat
+
+Print "JS" 10 times using repeat().
+
+🔹 Challenge Exercises (Advanced)
+Custom Masking
+
+Given a credit card number "1234567812345678", mask all but the last 4 digits → "************5678".
+
+Word Frequency
+
+Count how many times "the" appears in "The quick brown fox jumps over the lazy dog" (case-insensitive).
+
+Dynamic Sentence
+
+Write a function that takes a name and returns:
+"Hello, NAME! Welcome to JavaScript."  
+(Use template literals).
